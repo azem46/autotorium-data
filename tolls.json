@@ -195,5 +195,17 @@
       "dc": 16.49,
       "color": "#F97316"
     }
-  ]
+  ],
+  "fuelAlert": {
+    "id": "fuel_2026-12-07_diesel_discount_572",
+    "active": true,
+    "fuelType": "diesel",
+    "changeType": "discount",
+    "amount": 5.72,
+    "title": "Motorine ₺5.72 İndirim Bekleniyor",
+    "message": "Motorine bu gece yarısından itibaren ₺5.72 indirim bekleniyor. Yakıt alımınızı yarına erteleyebilirsiniz.",
+    "effectiveDate": "2026-12-07 23:59",
+    "source": "Bursa Hakimiyet, kayserihaber.com",
+    "verifiedAt": "2026-12-07"
+  }
 }
